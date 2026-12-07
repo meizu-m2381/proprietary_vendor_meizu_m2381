@@ -885,7 +885,6 @@ PRODUCT_PACKAGES += \
     mz_vendor_etc_selinux_vendor_mac_permissions_xml \
     mz_vendor_etc_selinux_vendor_property_contexts \
     mz_vendor_etc_selinux_vendor_seapp_contexts \
-    mz_vendor_etc_selinux_vendor_service_contexts \
     mz_vendor_etc_selinux_vndservice_contexts \
     mz_vendor_etc_sensors_config_json_lst \
     mz_vendor_etc_sensors_config_kailua_ak991x_0_json \
